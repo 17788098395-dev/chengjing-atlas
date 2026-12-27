@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN" data-design="a">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f3eee3" />
+    <meta name="description" content="赛博文旅 —— 以图录与 3D 数字模型走进西安、重庆、成都、长沙、北京的地标与街区。三套设计方案：A 宣纸图录 / B 墨夜灯箱 / C 现代展陈。" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231f1a15'/%3E%3Crect x='6' y='6' width='52' height='52' fill='none' stroke='%23b23a26' stroke-width='2'/%3E%3Cpath d='M16 44 28 18h8l12 26h-7l-3-6H26l-3 6zm11-12h8l-4-8z' fill='%23f3eee3'/%3E%3C/svg%3E" />
+    <title>赛博文旅 · 五城文旅图录</title>
+    <script>
+      // 早于样式与模块执行：避免三套设计切换时闪屏（默认 A 宣纸图录；localStorage 记忆上次选择）
+      (function () {
+        try {
+          var d = localStorage.getItem('chengjing:design');
+          if (d !== 'a' && d !== 'b' && d !== 'c') d = 'a';
+          document.documentElement.setAttribute('data-design', d);
+        } catch (e) {
+          document.documentElement.setAttribute('data-design', 'a');
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-B4hg1884.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-XKyaHtl9.js">
+    <link rel="modulepreload" crossorigin href="/assets/three-vendor-DY0bgGWj.js">
+    <link rel="stylesheet" crossorigin href="/assets/style-CsS8Rv_V.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>赛博文旅需要启用 JavaScript 以加载 3D 数字地标与城市图录。</noscript>
+  </body>
+</html>
